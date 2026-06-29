@@ -1,0 +1,69 @@
+.card{
+
+width:350px;
+
+background:white;
+
+border-radius:12px;
+
+overflow:hidden;
+
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+}
+
+.card h2{
+
+padding:15px;
+
+}
+
+.card p{
+
+padding:0 15px;
+
+color:#666;
+
+}
+
+.card button{
+
+margin:20px 15px;
+
+padding:12px 25px;
+
+border:none;
+
+background:#222;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+.blog-link{
+
+text-decoration:none;
+
+color:black;
+
+}

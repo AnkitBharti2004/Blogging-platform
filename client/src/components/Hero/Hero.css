@@ -1,0 +1,61 @@
+.hero{
+
+height:80vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#f5f5f5;
+
+}
+
+.hero-content{
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+margin-bottom:30px;
+
+color:#666;
+
+}
+
+.hero button{
+
+padding:15px 35px;
+
+font-size:18px;
+
+border:none;
+
+background:#222;
+
+color:white;
+
+cursor:pointer;
+
+border-radius:8px;
+
+}
+
+.hero button:hover{
+
+background:#ff9800;
+
+}

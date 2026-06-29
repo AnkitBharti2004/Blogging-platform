@@ -1,0 +1,60 @@
+.edit-blog{
+
+display:flex;
+
+justify-content:center;
+
+padding:40px;
+
+}
+
+.edit-blog form{
+
+width:700px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px rgba(0,0,0,.2);
+
+}
+
+.edit-blog input,
+.edit-blog textarea{
+
+padding:12px;
+
+font-size:16px;
+
+}
+
+.edit-blog button{
+
+padding:12px;
+
+background:#222;
+
+color:white;
+
+border:none;
+
+cursor:pointer;
+
+font-size:16px;
+
+}
+
+.edit-blog button:hover{
+
+background:orange;
+
+}

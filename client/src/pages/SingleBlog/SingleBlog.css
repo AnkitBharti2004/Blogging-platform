@@ -1,0 +1,31 @@
+.single-blog{
+
+width:70%;
+
+margin:40px auto;
+
+}
+
+.single-blog img{
+
+width:100%;
+
+border-radius:10px;
+
+margin-bottom:20px;
+
+}
+
+.single-blog h1{
+
+margin-bottom:20px;
+
+}
+
+.single-blog p{
+
+margin-bottom:15px;
+
+line-height:1.7;
+
+}
