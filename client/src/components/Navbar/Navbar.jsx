@@ -6,14 +6,23 @@ function Navbar() {
     const user = JSON.parse(localStorage.getItem("user"));
 
     return (
-
+           
         <nav className="navbar">
-
+          
             <Link to="/" className="logo">
-                BlogApp
+                <img src= "/uqby13m1.png"  alt="logo" className="logo-img"/>
             </Link>
 
             <div>
+                <button onClick={() => {
+                        if (window.history.state && window.history.state.idx > 0) {
+                            navigate(-1);
+                        } else {
+                            navigate("/");
+                        }
+                    }}>
+                     ← Back
+                </button>
 
                 {
                     user ? (

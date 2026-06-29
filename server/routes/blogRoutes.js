@@ -3,16 +3,6 @@ const protect = require("../middleware/authMiddleware");
 const { createBlog ,getAllBlogs ,getSingleBlog ,updateBlog ,deleteBlog} = require("../controllers/blogController");
 
 const router = express.Router();
-
-// router.get("/create", protect, (req, res) => {
-
-//     res.json({
-//         success:true,
-//         message:"Welcome, Authorized User",
-//         user:req.user
-//     });
-
-// });
 router.get("/",getAllBlogs);
 
 router.get("/:id",getSingleBlog);

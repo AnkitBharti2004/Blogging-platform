@@ -35,10 +35,6 @@ function CreateBlog() {
 
             navigate("/");
 
-        // } catch (error) {
-
-        //     alert(error.response?.data?.message || "Something went wrong");
-
          }catch (error) {
 
             console.log(error);

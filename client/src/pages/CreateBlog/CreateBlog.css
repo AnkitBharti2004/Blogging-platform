@@ -5,6 +5,7 @@ display:flex;
 justify-content:center;
 
 padding:40px;
+background-color: rgb(115, 114, 107);
 
 }
 
@@ -18,7 +19,7 @@ flex-direction:column;
 
 gap:20px;
 
-background:white;
+background:rgb(228, 227, 227);
 
 padding:30px;
 
@@ -43,7 +44,7 @@ padding:15px;
 
 background:#222;
 
-color:white;
+color:#f3f0f0;
 
 border:none;
 
@@ -55,6 +56,6 @@ font-size:17px;
 
 .create-blog button:hover{
 
-background:orange;
+background:rgb(149, 217, 117);
 
 }

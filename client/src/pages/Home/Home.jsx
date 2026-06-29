@@ -1,10 +1,6 @@
-// import Navbar from "../../components/Navbar/Navbar";
-// import Hero from "../../components/Hero/Hero";
-// import BlogCard from "../../components/BlogCard/BlogCard";
-// import Categories from "../../components/Categories/Categories";
-// import Footer from "../../components/Footer/Footer";
- import "./Home.css";
-
+import Categories from "../../components/Categories/Categories";
+import Footer from "../../components/Footer/Footer";
+import "./Home.css";
 import { useEffect, useState } from "react";
 import api from "../../services/api";
 import Navbar from "../../components/Navbar/Navbar";
@@ -39,7 +35,6 @@ function Home() {
     return (
 
         <>
-            <Navbar />
 
             <div className="blog-container">
 
